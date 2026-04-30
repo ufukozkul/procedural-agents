@@ -1,0 +1,79 @@
+# Army Project
+
+Welcome to the **Army** project! This repository contains a full-stack application consisting of a ReAct-based AI agent backend and a modern React frontend.
+
+## Project Structure
+
+The project is divided into two main directories:
+
+- **`backend/`**: A Python-based ReAct agent built with `agents-cli` and `uv` package manager.
+- **`frontend/`**: A React application built with Vite, TypeScript, and SWC/Oxc.
+
+```
+army/
+├── backend/       # AI Agent logic and API (Python)
+└── frontend/      # Web User Interface (React + Vite)
+```
+
+## Prerequisites
+
+Make sure you have the following installed on your system:
+- [Node.js](https://nodejs.org/) (for the frontend)
+- [uv](https://docs.astral.sh/uv/getting-started/installation/) (Python package manager for the backend)
+- **agents-cli** (`uv tool install google-agents-cli`)
+
+---
+
+## 🚀 How to Run the Project
+
+You will need to run the backend and the frontend in separate terminal windows.
+
+### 1. Running the Backend
+
+The backend provides the API and the core agent logic.
+
+1. Navigate to the backend directory:
+   ```bash
+   cd backend
+   ```
+2. Install dependencies:
+   ```bash
+   agents-cli install
+   ```
+3. Run the local development server (playground):
+   ```bash
+   agents-cli playground
+   ```
+   *Note: Ensure your `.env` file is properly configured in the `backend/` directory with necessary credentials (e.g., Google API keys).*
+
+### 2. Running the Frontend
+
+The frontend provides the user interface to interact with the backend.
+
+1. Open a new terminal and navigate to the frontend directory:
+   ```bash
+   cd frontend
+   ```
+2. Install the Node dependencies:
+   ```bash
+   npm install
+   ```
+3. Start the Vite development server:
+   ```bash
+   npm run dev
+   ```
+
+Open the URL provided by Vite (usually `http://localhost:5173`) in your browser to interact with the application.
+
+---
+
+## Development & Deployment
+
+### Backend
+- Edit your agent logic in `backend/app/agent.py`. The playground auto-reloads on save.
+- Deploy via Google Cloud using `agents-cli deploy`.
+
+### Frontend
+- Edit your components inside `frontend/src/`. Vite provides Hot Module Replacement (HMR) for instant updates.
+
+For more detailed information on each part of the system, please refer to the specific README files located in the `backend/` and `frontend/` directories.
