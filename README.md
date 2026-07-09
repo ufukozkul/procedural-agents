@@ -1,6 +1,9 @@
+
 # Army Project
 
 Welcome to the **Army** project! This repository contains a full-stack application consisting of a ReAct-based AI agent backend and a modern React frontend.
+
+<img width="1325" height="705" alt="army_1" src="https://github.com/user-attachments/assets/53350dc6-53f5-4769-9f76-878af5198daf" />
 
 ## Project Structure
 
