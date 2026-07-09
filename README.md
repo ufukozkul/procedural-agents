@@ -2,8 +2,18 @@
 # Army Project
 
 Welcome to the **Army** project! This repository contains a full-stack application consisting of a ReAct-based AI agent backend and a modern React frontend.
-
+## Flow 1
 <img width="1325" height="705" alt="army_1" src="https://github.com/user-attachments/assets/53350dc6-53f5-4769-9f76-878af5198daf" />
+
+## Flow 2
+<img width="1381" height="737" alt="army_2" src="https://github.com/user-attachments/assets/abe16cd9-9ed8-4302-8946-b32de7d45c20" />
+
+## Flow 3
+<img width="1390" height="741" alt="army_3" src="https://github.com/user-attachments/assets/68641831-c0cc-453b-bca3-7830f9aaac45" />
+
+## Flow 4
+<img width="1356" height="714" alt="army_4" src="https://github.com/user-attachments/assets/8ce93d0b-d586-4d13-81c0-882217ea5afc" />
+
 
 ## Project Structure
 
